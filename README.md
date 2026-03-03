@@ -1,3 +1,5 @@
+<meta name="google-site-verification" content="gBqS4kejf-kiig3tFxqB9DgBTEum9S2L0YjxChbvv3s" />
+
 # Study materials for the CompTIA Security+ SY0-701 certification exam.
 
 ## Here is a breakdown of the files in your list:
